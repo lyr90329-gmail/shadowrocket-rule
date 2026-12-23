@@ -1,3 +1,4 @@
+#!url=https://github.com/lyr90329-gmail/shadowrocket-rule/blob/main/apple_siri.sgmodule
 #!name=Apple Intelligence
 #!desc=Route these domains to a supported-region proxy group, such as a US node.
 
