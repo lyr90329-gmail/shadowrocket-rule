@@ -1,0 +1,29 @@
+#!name=Apple Intelligence
+#!desc=Route these domains to a supported-region proxy group, such as a US node.
+
+DOMAIN,guzzoni.apple.com,AI
+DOMAIN,api-siri-prod.apple.com,AI
+DOMAIN,seed.siri.apple.com,AI
+DOMAIN,wps.apple.com,AI
+DOMAIN,mask-api.fe.apple-dns.net,AI
+DOMAIN,mask-api.fe2.apple-dns.net,AI
+DOMAIN,mask-api.icloud.com,AI
+DOMAIN,mask-t.apple-dns.net,AI
+DOMAIN,mask.apple-dns.net,AI
+DOMAIN,probe.icloud.com,AI
+DOMAIN,metrics.icloud.com,AI
+DOMAIN,apple-carry-relay.cloudflare.com,AI
+DOMAIN-SUFFIX,smoot.apple.com,AI
+DOMAIN-SUFFIX,apple-relay.akamaized.net,AI
+DOMAIN-SUFFIX,apple-relay.apple.com,AI
+DOMAIN-SUFFIX,apple-relay.cloudflare.com,AI
+DOMAIN-SUFFIX,apple-relay.fastly-edge.com,AI
+DOMAIN-SUFFIX,apple-relay.mask.apple-dns.net,AI
+DOMAIN-SUFFIX,cp4.cloudflare.com,AI
+DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com,AI
+DOMAIN-SUFFIX,gateway.icloud.com,AI
+DOMAIN-SUFFIX,ls.apple.com,AI
+DOMAIN-SUFFIX,mask-h2.icloud.com,AI
+DOMAIN-SUFFIX,mask.icloud.com,AI
+DOMAIN-SUFFIX,apps.mzstatic.com,AI
+DOMAIN-KEYWORD,siri,AI
