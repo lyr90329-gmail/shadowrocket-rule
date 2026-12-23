@@ -1,6 +1,7 @@
 #!name=Apple Intelligence
 #!desc=Route these domains to a supported-region proxy group, such as a US node.
 
+[Rule]
 DOMAIN,guzzoni.apple.com,AI
 DOMAIN,api-siri-prod.apple.com,AI
 DOMAIN,seed.siri.apple.com,AI
